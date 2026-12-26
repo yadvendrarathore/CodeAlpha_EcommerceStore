@@ -1,0 +1,61 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+body { background:#f4f6f8; }
+
+header {
+  background:#131921; color:white;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 30px; position:sticky; top:0;
+}
+header button {
+  background:#febd69; border:none; padding:9px 16px;
+  border-radius:5px; cursor:pointer; font-weight:bold; margin-left:8px;
+}
+#userName { margin-right:10px; }
+
+.hero { text-align:center; padding:40px 20px; background:#232f3e; color:white; }
+.hero input {
+  margin-top:18px; padding:12px; width:320px; max-width:90%;
+  border:none; border-radius:25px; outline:none;
+}
+
+#products {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px; padding:30px;
+}
+.card {
+  background:white; border-radius:10px; padding:15px;
+  text-align:center; box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.card img { width:100%; height:180px; object-fit:cover; border-radius:8px; }
+.card h3 { margin:12px 0 6px; }
+.card p { color:#b12704; font-weight:bold; font-size:18px; }
+.card button {
+  background:#ffd814; border:none; padding:10px 20px;
+  border-radius:20px; cursor:pointer; margin-top:12px; font-weight:bold;
+}
+.card button:hover { background:#f7ca00; }
+
+.modal {
+  display:none; position:fixed; inset:0;
+  background:rgba(0,0,0,0.6); z-index:10;
+}
+.modal-content {
+  background:white; width:420px; max-width:92%;
+  margin:70px auto; padding:25px; border-radius:10px; position:relative;
+}
+.close { position:absolute; right:18px; top:12px; cursor:pointer; font-size:20px; }
+.modal-content input {
+  width:100%; padding:12px; margin:10px 0;
+  border:1px solid #ccc; border-radius:6px;
+}
+.order-btn {
+  width:100%; background:#ffd814; border:none; padding:13px;
+  border-radius:25px; font-weight:bold; cursor:pointer; margin-top:15px;
+}
+.cart-item {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:10px 0; border-bottom:1px solid #eee;
+}
+.cart-item button {
+  padding:4px 10px; margin:0 4px; cursor:pointer;
+}
